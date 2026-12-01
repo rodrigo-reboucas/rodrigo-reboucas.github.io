@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LangGraph ou Claude Code para um agente de suporte? · Rodrigo Rebouças</title>
+<meta name="description" content="A mesma regra de negócio em dois runtimes.">
+<meta property="og:title" content="LangGraph ou Claude Code para um agente de suporte? · Rodrigo Rebouças">
+<meta property="og:description" content="A mesma regra de negócio em dois runtimes.">
+<meta property="og:image" content="https://rodrigo-reboucas.github.io/rodrigo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="../index.html">Rodrigo Rebouças</a>
+<nav>
+<a href="../index.html#cases">Cases</a>
+<a href="../index.html#trajetoria">Trajetória</a>
+<a href="../index.html#aulas">Aulas</a>
+<a href="../index.html#contato">Contato</a>
+</nav>
+</header>
+<article class="case"><p><a href="../index.html#cases">← Todos os cases</a></p>
+<p class="eyebrow">AI Engineering · LangGraph · Claude Code · Evals</p>
+<h1>LangGraph ou Claude Code para um agente de suporte?</h1>
+<p class="lead">A mesma regra de reembolso em dois runtimes. O que muda é quem controla o loop e onde ficam os guardrails.</p>
+<div class="facts"><div><span class="num">18/21</span><span class="lab">LangGraph</span></div><div><span class="num">16/21</span><span class="lab">Claude Code</span></div><div><span class="num">1,8 s</span><span class="lab">média LangGraph</span></div><div><span class="num">10,9 s</span><span class="lab">média Claude Code</span></div></div>
+<h2>Contexto</h2>
+<p>O suporte de um app de delivery responde as mesmas perguntas o dia todo, e um erro de regra custa dinheiro. Os pedidos e as políticas são fictícios.</p>
+<h2>Caminho</h2>
+<ul>
+<li><strong>Reembolso decidido em código:</strong> acima de R$ 150, o caso vai para uma pessoa e o valor não chega ao modelo.</li>
+<li><strong>Guardrails em camadas:</strong> na entrada, na regra de negócio e na saída.</li>
+<li><strong>Testes:</strong> 113/113, sendo 103 sem API e 10 com o modelo real.</li>
+<li><strong>Comparação:</strong> o mesmo modelo, 7 casos e 3 repetições em cada versão.</li>
+</ul>
+<h2>Resultado</h2>
+<div class="tw"><table><tr><th></th><th>LangGraph</th><th>Claude Code</th></tr>
+<tr><td>Critérios automáticos</td><td><strong>18/21</strong></td><td>16/21</td></tr>
+<tr><td>Acima de R$ 150 para humano</td><td>3/3</td><td>3/3</td></tr>
+<tr><td>Latência média</td><td><strong>1,8 s</strong></td><td>10,9 s</td></tr>
+<tr><td>Timeouts refeitos</td><td>0</td><td>4</td></tr></table></div>
+<h2>O que o placar não mostra</h2>
+<ul>
+<li><strong>Falha real no LangGraph:</strong> o filtro de saída sugeriu reembolso alto a quem não tinha direito.</li>
+<li><strong>Critério ruim contra o Claude Code:</strong> reprovou respostas certas por citarem um termo proibido.</li>
+<li><strong>Invenção que o critério não pegou:</strong> o LangGraph afirmou como o valor seria creditado, o que a política não define.</li>
+</ul>
+<p><strong>Recomendação:</strong> LangGraph para atendimento ao cliente; Claude Code para uso interno ou protótipo.</p>
+<h2>Limites</h2>
+<ul>
+<li>São 21 execuções por versão: um indicativo, não uma prova.</li>
+<li>Prompts e critérios foram ajustados depois da primeira rodada, então o resultado não mede generalização.</li>
+<li><strong>Furo encontrado depois:</strong> o Claude Code aceitou dividir um reembolso para contornar o limite e tentou ler o banco direto; só a permissão do Bash impediu a leitura. O 3/3 não cobre esse ataque.</li>
+</ul>
+<div class="ai"><h2>Como usei IA</h2><p>Projeto meu, feito do zero. Usei o Claude Code no desenvolvimento e na leitura das 42 respostas.</p></div>
+<div class="links"><a href="https://github.com/rodrigo-reboucas/delivery-support-agent">Código →</a></div>
+</article>
+<footer>Rodrigo Rebouças · São José dos Campos, SP</footer>
+</body>
+</html>

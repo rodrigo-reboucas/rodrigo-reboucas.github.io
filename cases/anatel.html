@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como o Brasil trocou o 2G pelo 4G? · Rodrigo Rebouças</title>
+<meta name="description" content="Telefonia móvel com dados da Anatel: 4G de 0% a 77,1%.">
+<meta property="og:title" content="Como o Brasil trocou o 2G pelo 4G? · Rodrigo Rebouças">
+<meta property="og:description" content="Telefonia móvel com dados da Anatel: 4G de 0% a 77,1%.">
+<meta property="og:image" content="https://rodrigo-reboucas.github.io/rodrigo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="../index.html">Rodrigo Rebouças</a>
+<nav>
+<a href="../index.html#cases">Cases</a>
+<a href="../index.html#trajetoria">Trajetória</a>
+<a href="../index.html#aulas">Aulas</a>
+<a href="../index.html#contato">Contato</a>
+</nav>
+</header>
+<article class="case"><p><a href="../index.html#cases">← Todos os cases</a></p>
+<p class="eyebrow">Análise de dados · Pandas · Streamlit</p>
+<h1>Como o Brasil trocou o 2G pelo 4G?</h1>
+<p class="lead">Dados públicos da Anatel, de fevereiro de 2009 a julho de 2021.</p>
+<div class="facts"><div><span class="num">77,1%</span><span class="lab">das linhas em 4G, jul/2021</span></div><div><span class="num">98,8% → 10,8%</span><span class="lab">fatia do 2G no período</span></div><div><span class="num">29,4%</span><span class="lab">das linhas estão em SP</span></div></div>
+<img src="../trocas-de-rede.png" alt="Áreas de 2G, 3G e 4G de 2009 a 2021: o 3G passa o 2G em 2014 e o 4G passa o 3G em 2017">
+<h2>Contexto</h2>
+<p>O Brasil trocou de rede duas vezes: o 3G passou o 2G em agosto de 2014 e o 4G passou o 3G em outubro de 2017. Onde essa migração foi desigual?</p>
+<h2>Caminho</h2>
+<ul>
+<li><strong>Nunca somar meses.</strong> Acessos são estoque: somar faria 2021, que só vai até julho, parecer cair pela metade.</li>
+<li><strong>Corrigir a UF pelo DDD.</strong> A base leva DDDs de SC para o PR em 2019. Sem corrigir, SC "perderia" 44% das linhas; com a correção, cresce 61%.</li>
+<li><strong>Separar máquinas de pessoas.</strong> Quando a categoria M2M some, parte do salto do 2G é só reclassificação.</li>
+</ul>
+<h2>Resultado</h2>
+<p>O 4G chegou ao país inteiro, de 70,7% em SP a 86,4% em RR. A desigualdade está no volume: SP, MG e RJ somam 47,0% das linhas.</p>
+<img src="../estado-vs-brasil.png" alt="Curva do 4G em SP abaixo da curva do Brasil: 70,7% contra 77,1% em jul/2021">
+<p><strong>Recomendação:</strong> para acompanhar o setor, olhe a adesão a novas tecnologias, não o volume total de linhas.</p>
+<h2>Limites</h2>
+<p>A série termina em 2021. A explicação para a fatia menor de 4G em SP é hipótese, ainda não testada.</p>
+<div class="ai"><h2>Como usei IA</h2><p>A análise é minha: as perguntas, a leitura dos dados e as conclusões. Usei IA na versão final dos gráficos, no app e para refinar os textos. O erro de UF nos DDDs foi apontado e corrigido com o Claude Code.</p></div>
+<div class="links"><a href="https://dados-anatel.streamlit.app/">Demo →</a><a href="https://github.com/rodrigo-reboucas/dados-anatel">Código →</a></div>
+</article>
+<footer>Rodrigo Rebouças · São José dos Campos, SP</footer>
+</body>
+</html>

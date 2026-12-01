@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mais views significa mais engajamento? · Rodrigo Rebouças</title>
+<meta name="description" content="Pipeline PySpark com 1.869 vídeos do YouTube.">
+<meta property="og:title" content="Mais views significa mais engajamento? · Rodrigo Rebouças">
+<meta property="og:description" content="Pipeline PySpark com 1.869 vídeos do YouTube.">
+<meta property="og:image" content="https://rodrigo-reboucas.github.io/rodrigo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top">
+<a class="brand" href="../index.html">Rodrigo Rebouças</a>
+<nav>
+<a href="../index.html#cases">Cases</a>
+<a href="../index.html#trajetoria">Trajetória</a>
+<a href="../index.html#aulas">Aulas</a>
+<a href="../index.html#contato">Contato</a>
+</nav>
+</header>
+<article class="case"><p><a href="../index.html#cases">← Todos os cases</a></p>
+<p class="eyebrow">Engenharia de dados · PySpark · Streamlit</p>
+<h1>Mais views significa mais engajamento?</h1>
+<p class="lead">Um pipeline em camadas para responder uma pergunta, com baseline e limites declarados.</p>
+<div class="facts"><div><span class="num">1º → 8º</span><span class="lab">mrbeast em views e em engajamento</span></div><div><span class="num">-0,52</span><span class="lab">correlação entre views e engajamento</span></div><div><span class="num">1.869</span><span class="lab">vídeos</span></div></div>
+<h2>Contexto</h2>
+<p>Quais temas geram mais engajamento proporcional às visualizações? Os dados são públicos (Kaggle, CC0), com vídeos de 2007 a 2022.</p>
+<h2>Caminho</h2>
+<ul>
+<li><strong>Engajamento é taxa, não soma:</strong> curtidas e comentários divididos por views.</li>
+<li><strong>Mediana por vídeo,</strong> para um viral não definir o tema.</li>
+<li><strong>Só vídeos com 30 dias ou mais:</strong> sem isso, crypto seria o 1º com 2 vídeos maduros em 50.</li>
+<li><strong>Baseline primeiro:</strong> a média tem R² próximo de 0; o modelo completo chega a 0,853.</li>
+</ul>
+<h2>Resultado</h2>
+<p>Nos 25 temas do ranking, game development lidera, com 4,5% de engajamento mediano.</p>
+<p><strong>Recomendação:</strong> compare a taxa mediana de vídeos com idade parecida, não o total de interações.</p>
+<h2>Limites</h2>
+<ul>
+<li>O volume é pequeno: aqui o PySpark mostra método, não escala.</li>
+<li>O modelo é associação, não causa, e a amostra não representa o YouTube.</li>
+</ul>
+<div class="ai"><h2>Como usei IA</h2><p>Projeto meu, a partir de notebooks de um curso que criei. Usei o Claude Code no desenvolvimento do pipeline e do app.</p></div>
+<div class="links"><a href="https://rodrigo-reboucas-youtube-analytics-pyspark.streamlit.app/">Demo →</a><a href="https://github.com/rodrigo-reboucas/youtube-analytics-pyspark">Código →</a></div>
+</article>
+<footer>Rodrigo Rebouças · São José dos Campos, SP</footer>
+</body>
+</html>
